@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TerrasDensity.HasNatDensity.of_superset_of_tendsto_one",
+    "TerrasDensity.card_contracting_words_asymptotic",
+    "TerrasDensity.finiteStoppingTimeSet_natDensity_one",
+    "TerrasDensity.finiteStoppingTime_natDensity_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

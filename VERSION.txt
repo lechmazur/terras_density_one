@@ -1,0 +1,42 @@
+Terras density-one Lean proof bundle
+Checked date: 2026-07-05 UTC
+
+Lean toolchain:
+  leanprover/lean4:v4.30.0-rc2
+  Lean commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc
+  Lake version 5.0.0-src+3dc1a08
+
+Pinned dependencies:
+  mathlib rev 5450b53e5ddc75d46418fabb605edbf36bd0beb6
+  See lake-manifest.json for inherited dependency revisions.
+
+Top-level checked proof module:
+  TerrasDensity
+
+Comparator config:
+  comparator.json
+
+Comparator targets:
+  TerrasDensity.HasNatDensity.of_superset_of_tendsto_one
+  TerrasDensity.card_contracting_words_asymptotic
+  TerrasDensity.finiteStoppingTimeSet_natDensity_one
+  TerrasDensity.finiteStoppingTime_natDensity_one
+
+Validation commands run:
+  lake exe cache get
+  lake build TerrasDensity Challenge Solution
+  tools/check_no_sorry.sh
+  scripts/audit_sorries.sh .
+  lake env lean AxiomAudit.lean
+  lake env comparator comparator.json
+
+Comparator status:
+  Run date 2026-07-05
+  Tool installer: scripts/install_comparator_tools.sh
+  Result: Lean default kernel accepts the solution; comparator reported "Your solution is okay!"
+  comparator v4.30.0-rc2, commit 95e46e658f5955ba1b01596d4ac668630476008c
+  lean4export v4.30.0-rc2, commit 12581a6b680d8478175596338eb2d53383a323e3
+  landrun v0.1.15, commit 1a5085c31a4e15b371e632a67b5c93a180901e0a
+
+Exact repository identity:
+  Use `git rev-parse HEAD` after placing this bundle in a repository.

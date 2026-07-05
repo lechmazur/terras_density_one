@@ -1,0 +1,13 @@
+.lake/
+.tools/
+/.env
+/.direnv/
+*.olean
+*.ilean
+*.c
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.trace

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this Lean formalization, please cite it as below."
+type: software
+title: "A Lean formalization of Terras's finite-stopping-time density-one theorem"
+authors:
+  - family-names: Mazur
+    given-names: Lech
+year: 2026
+keywords:
+  - Lean
+  - mathlib
+  - number theory
+  - Collatz
+  - Terras theorem

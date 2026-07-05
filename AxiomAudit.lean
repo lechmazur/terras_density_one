@@ -1,0 +1,6 @@
+import TerrasDensity
+
+#print axioms TerrasDensity.HasNatDensity.of_superset_of_tendsto_one
+#print axioms TerrasDensity.card_contracting_words_asymptotic
+#print axioms TerrasDensity.finiteStoppingTimeSet_natDensity_one
+#print axioms TerrasDensity.finiteStoppingTime_natDensity_one
